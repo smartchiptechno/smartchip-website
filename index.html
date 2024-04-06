@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+  <title>smartChip</title>
+  <meta content="" name="description" />
+  <meta content="" name="keywords" />
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.ico" rel="icon" />
+  <link href="assets/img/android-chrome-512x512.png" rel="apple-touch-icon" />
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet" />
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet" />
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet" />
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet" />
+
+  <script type="module">
+    import emailjsCom from 'https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/+esm'
+  </script>
+
+  <script type='text/javascript' src='https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js'></script>
+
+  <script type='text/javascript'>
+    (function () {
+      emailjs.init('hvDyJWOon2jqQbYeC');
+    })();
+
+
+
+    function trigger() {
+      // e?.preventDefault();
+      var templateParams = {
+        to_name: "Satish",
+        subject: document.getElementById('subject').value,
+        message: document.getElementById('message').value,
+        from_name: document.getElementById('name').value,
+        from_email: document.getElementById('email').value,
+        contact_no: document.getElementById('phone').value,
+      };
+
+      emailjs.send('service_2uhdjyc', 'template_zefad0b', templateParams)
+        .then(function (response) {
+          console.log('SUCCESS!', response.status, response.text);
+          document.querySelector('.sent-message').classList.add('d-block');
+          setTimeout(() => {
+            document.querySelector('.sent-message').classList.remove('d-block');
+          }, 2000);
+          document.getElementById('subject').value = ''
+          document.getElementById('message').value = ''
+          document.getElementById('name').value = ''
+          document.getElementById('email').value = ''
+          document.getElementById('phone').value = ''
+        }, function (err) {
+          console.log('FAILED...', err);
+        });
+    }
+  </script>
+
+
+  <!-- =======================================================
+  * Template Name: Anyar
+  * Template URL: https://bootstrapmade.com/anyar-free-multipurpose-one-page-bootstrap-theme/
+  * Updated: Mar 17 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center justify-content-center justify-content-md-between">
+      <div class="contact-info d-flex align-items-center">
+        <i class="bi bi-envelope-fill"></i><a href="mailto:contact@example.com">info@smartchiptechno.com</a>
+        <i class="bi bi-phone-fill phone-icon"></i> +91 4046008123
+      </div>
+      <div class="cta d-none d-md-block">
+        <a href="#about" class="scrollto">Get Started</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center justify-content-between">
+      <!-- <h1 class="logo"><a href="index.html">SmartChip</a></h1> -->
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <a href="index.html" class="logo"><img src="assets/img/smatrchipLogo.png" alt="" class="img-fluid"></a>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
+          <li><a class="nav-link scrollto" href="#services">Services</a></li>
+          <!-- <li>
+            <a class="nav-link scrollto" href="#portfolio">Portfolio</a>
+          </li> -->
+          <li><a class="nav-link scrollto" href="#team">Team</a></li>
+          <!-- <li><a class="nav-link scrollto" href="#pricing">Pricing</a></li> -->
+          <!-- <li><a href="blog.html">Blog</a></li> -->
+          <!-- <li class="dropdown">
+            <a href="#"><span>Drop Down</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="#">Drop Down 1</a></li>
+              <li class="dropdown">
+                <a href="#"><span>Deep Drop Down</span>
+                  <i class="bi bi-chevron-right"></i></a>
+                <ul>
+                  <li><a href="#">Deep Drop Down 1</a></li>
+                  <li><a href="#">Deep Drop Down 2</a></li>
+                  <li><a href="#">Deep Drop Down 3</a></li>
+                  <li><a href="#">Deep Drop Down 4</a></li>
+                  <li><a href="#">Deep Drop Down 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Drop Down 2</a></li>
+              <li><a href="#">Drop Down 3</a></li>
+              <li><a href="#">Drop Down 4</a></li>
+            </ul>
+          </li> -->
+          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+      <!-- .navbar -->
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex justify-cntent-center align-items-center">
+    <div id="heroCarousel" data-bs-interval="5000" class="container carousel carousel-fade" data-bs-ride="carousel">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="carousel-container">
+          <h2 class="animate__animated animate__fadeInDown">
+            Welcome to <span>SmartChip</span>
+          </h2>
+          <p class="animate__animated animate__fadeInUp">
+            At SmartChip, we specialize in cutting-edge technology solutions
+            to meet the diverse needs of modern businesses. With a focus on
+            mobile app development, artificial intelligence (AI), and web
+            development, we empower organizations to thrive in the digital
+            era.
+          </p>
+          <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="carousel-container">
+          <h2 class="animate__animated animate__fadeInDown">
+            Artificial Intelligence (AI)
+          </h2>
+          <p class="animate__animated animate__fadeInUp">
+            Unlock the potential of AI with SmartChip. From machine learning
+            algorithms to natural language processing (NLP) systems, we
+            harness the power of AI to automate tasks, gain valuable insights
+            from data, and enhance decision-making processes. Let us help you
+            leverage AI technologies to stay ahead in today's competitive
+            landscape.
+          </p>
+          <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="carousel-container">
+          <h2 class="animate__animated animate__fadeInDown">
+            Mobile App Development
+          </h2>
+          <p class="animate__animated animate__fadeInUp">
+            Our team of experienced developers crafts innovative and
+            user-friendly mobile applications tailored to your specific
+            requirements. Whether you need a consumer-facing app to engage
+            your audience or an enterprise-grade solution to streamline
+            internal processes, we have the expertise to bring your ideas to
+            life.
+          </p>
+          <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <div class="carousel-container">
+          <h2 class="animate__animated animate__fadeInDown">
+            Web Development
+          </h2>
+          <p class="animate__animated animate__fadeInUp">
+            Your online presence is crucial in the digital age. Our web
+            development services are designed to create visually stunning,
+            responsive websites that captivate your audience and drive
+            results. Whether you're launching a new website or revamping an
+            existing one, we deliver custom solutions that align with your
+            brand and business objectives.
+          </p>
+          <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+        </div>
+      </div>
+      <!-- Slide 5 -->
+      <div class="carousel-item">
+        <div class="carousel-container">
+          <h2 class="animate__animated animate__fadeInDown">
+            Cloud Solutions
+          </h2>
+          <p class="animate__animated animate__fadeInUp">
+            Embrace the flexibility and scalability of cloud computing with
+            our tailored cloud solutions. From migration to cloud-native
+            application development, we help businesses leverage the power of
+            leading cloud platforms such as AWS, Azure, and Google Cloud to
+            drive efficiency and innovation.
+          </p>
+          <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#heroCarousel" role="button" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bx bx-chevron-left" aria-hidden="true"></span>
+      </a>
+
+      <a class="carousel-control-next" href="#heroCarousel" role="button" data-bs-slide="next">
+        <span class="carousel-control-next-icon bx bx-chevron-right" aria-hidden="true"></span>
+      </a>
+    </div>
+  </section>
+  <!-- End Hero -->
+
+  <main id="main">
+    <!-- ======= Icon Boxes Section ======= -->
+    <section id="icon-boxes" class="icon-boxes">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0" data-aos="fade-up">
+            <div class="icon-box">
+              <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="2.5em" height="2.5em"
+                  viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="M21 11V9h-2V7a2.006 2.006 0 0 0-2-2h-2V3h-2v2h-2V3H9v2H7a2.006 2.006 0 0 0-2 2v2H3v2h2v2H3v2h2v2a2.006 2.006 0 0 0 2 2h2v2h2v-2h2v2h2v-2h2a2.006 2.006 0 0 0 2-2v-2h2v-2h-2v-2Zm-4 6H7V7h10Z" />
+                  <path fill="#f6b024"
+                    d="M11.361 8h-1.345l-2.01 8h1.027l.464-1.875h2.316L12.265 16h1.062Zm-1.729 5.324L10.65 8.95h.046l.983 4.374ZM14.244 8h1v8h-1z" />
+                </svg></div>
+              <h4 class="title"><a href="">Artificial Intelligence</a></h4>
+              <p class="description">
+                We empower businesses with intelligent solutions that automate
+                tasks,
+                analyze data, and provide valuable insights. From natural language processing to machine learning
+                algorithms, we
+                build
+                AI systems that optimize operations and drive growth.
+              </p>
+            </div>
+          </div>
+
+
+          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0" data-aos="fade-up"
+            data-aos-delay="100">
+            <div class="icon-box">
+              <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="2.5em" height="2.5em"
+                  viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="M7 5h10v2h2V3c0-1.1-.9-1.99-2-1.99L7 1c-1.1 0-2 .9-2 2v4h2zm8.41 11.59L20 12l-4.59-4.59L14 8.83L17.17 12L14 15.17zM10 15.17L6.83 12L10 8.83L8.59 7.41L4 12l4.59 4.59zM17 19H7v-2H5v4c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-4h-2z" />
+                </svg></div>
+              <h4 class="title"><a href="">Mobile App Development</a></h4>
+              <p class="description">
+                We specialize in crafting intuitive and feature-rich mobile applications for iOS and Android platforms.
+                we work closely with you to understand your requirements and develop
+                custom
+                mobile solutions that align with your business goals.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0" data-aos="fade-up"
+            data-aos-delay="200">
+            <div class="icon-box">
+              <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="2.5em" height="2.5em"
+                  viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="m4.8 11l1.9-1.9q.275-.275.275-.7T6.7 7.7q-.275-.275-.7-.275t-.7.275l-2.6 2.6q-.3.3-.3.7t.3.7l2.6 2.6q.275.275.7.275t.7-.275q.275-.275.275-.7t-.275-.7zm14.4 0l-1.9 1.9q-.275.275-.275.7t.275.7q.275.275.7.275t.7-.275l2.6-2.6q.3-.3.3-.7t-.3-.7l-2.6-2.6q-.275-.275-.7-.275t-.7.275q-.275.275-.275.7t.275.7zM2 6V5q0-.825.588-1.412T4 3h16q.825 0 1.413.588T22 5v1q0 .425-.288.713T21 7q-.425 0-.712-.288T20 6V5H4v1q0 .425-.288.713T3 7q-.425 0-.712-.288T2 6m7 15q-.425 0-.712-.288T8 20v-1H4q-.825 0-1.412-.587T2 17v-.975q0-.425.288-.7T3 15.05q.425 0 .713.287T4 16.05V17h16v-.975q0-.425.288-.7T21 15.05q.425 0 .713.287t.287.713V17q0 .825-.587 1.413T20 19h-4v1q0 .425-.288.713T15 21zm3-10" />
+                </svg></div>
+              <h4 class="title"><a href="">Web Development</a></h4>
+              <p class="description">
+                Our team of skilled developers creates responsive and scalable web applications tailored to your
+                specific needs.
+                Whether it's a corporate website, e-commerce platform, or a complex web portal, we ensure a seamless
+                user
+                experience across devices and browsers.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0" data-aos="fade-up"
+            data-aos-delay="300">
+            <div class="icon-box">
+              <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="2.5em" height="2.5em"
+                  viewBox="0 0 32 32">
+                  <path fill="#f6b024"
+                    d="M25.822 10.124a10 10 0 0 0-19.644 0A7.496 7.496 0 0 0 7.5 25H8v-2h-.5a5.496 5.496 0 0 1-.377-10.98l.836-.057l.09-.833a7.998 7.998 0 0 1 15.902 0l.09.833l.836.058A5.496 5.496 0 0 1 24.5 23H24v2h.5a7.496 7.496 0 0 0 1.322-14.876" />
+                  <path fill="#f6b024"
+                    d="M23 22v-2h-2.101a4.968 4.968 0 0 0-.732-1.753l1.49-1.49l-1.414-1.414l-1.49 1.49A4.968 4.968 0 0 0 17 16.101V14h-2v2.101a4.968 4.968 0 0 0-1.753.732l-1.49-1.49l-1.414 1.414l1.49 1.49A4.968 4.968 0 0 0 11.101 20H9v2h2.101a4.968 4.968 0 0 0 .732 1.753l-1.49 1.49l1.414 1.414l1.49-1.49a4.968 4.968 0 0 0 1.753.732V28h2v-2.101a4.968 4.968 0 0 0 1.753-.732l1.49 1.49l1.414-1.414l-1.49-1.49A4.968 4.968 0 0 0 20.899 22Zm-7 2a3 3 0 1 1 3-3a3.003 3.003 0 0 1-3 3" />
+                </svg></div>
+              <h4 class="title"><a href="">Cloud Solutions</a></h4>
+              <p class="description">
+                Embrace the flexibility and scalability of cloud computing with our tailored cloud solutions. From
+                migration to
+                cloud-native application development, we help businesses leverage the power of leading cloud platforms
+                such as
+                AWS, Azure, and Google Cloud to drive efficiency and innovation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Icon Boxes Section -->
+
+    <!-- ======= About Us Section ======= -->
+    <section id="about" class="about">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>About Us</h2>
+          <p>
+            Established in 2002, SmartChip Technologies has been at the
+            forefront of innovation, dedicated to delivering cutting-edge
+            solutions in Embedded Solutions, mobile app development, artificial intelligence, web
+            development, and cloud solutions. Our passion lies in harnessing
+            the power of technology to drive businesses forward, streamline
+            processes, and enhance user experiences.
+          </p>
+        </div>
+
+        <div class="row content">
+          <div class="col-lg-6">
+            <p>
+              Smartchip Technologies established in 2002 is a reputed manufacturer of Handheld Billing Machines in
+              India.
+              Despite commendable improvements in product design and customization as per its customer requirements
+              which
+              have made the company, a leader in the Smartcard segment.
+            </p>
+            <ul>
+              <li>
+                <i class="ri-check-double-line"></i><b>Expertise:</b> With years of experience in the industry, our team
+                comprises seasoned professionals with expertise across diverse technologies and domains.
+              </li>
+              <li>
+                <i class="ri-check-double-line"></i><b>Innovation:</b> We stay ahead of the curve by embracing emerging
+                technologies and methodologies to deliver innovative solutions that drive business success.
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-6 pt-4 pt-lg-0">
+            <p>
+              Employees of Smartchip Technologies are highly
+              qualified with professional experience in Smard Card Applications and embedded solutions.
+              Smartchip Technologies has got a strong technical team which can understand the customer needs and
+              interests.
+            </p>
+            <ul>
+              <!-- <li>
+                <i class="ri-check-double-line"></i><b>Collaboration:</b> We believe in fostering strong partnerships
+                with our clients, working closely with them throughout the development lifecycle to ensure their vision
+                is realized.
+              </li> -->
+              <li>
+                <i class="ri-check-double-line"></i><b>Quality Assurance:</b> Quality is at the core of everything we
+                do. We follow
+                rigorous testing processes and best practices to deliver robust, secure, and high-performance solutions.
+              </li>
+              <li>
+                <i class="ri-check-double-line"></i><b>Customer Satisfaction:</b> Our ultimate goal is the satisfaction
+                of our
+                clients. We are committed to delivering solutions that exceed expectations and add tangible value to
+                their businesses.
+              </li>
+            </ul>
+
+          </div>
+          <div class="text-center">
+            <a href="#" class="btn-learn-more">Learn More</a>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- End About Us Section -->
+
+    <!-- ======= Clients Section ======= -->
+    <!-- <section id="clients" class="clients">
+      <div class="container" data-aos="zoom-in">
+        <div class="clients-slider swiper">
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-1.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-2.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-3.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-4.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-5.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-6.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-7.png" class="img-fluid" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/img/clients/client-8.png" class="img-fluid" alt="" />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section> -->
+    <!-- End Clients Section -->
+
+    <!-- ======= Why Us Section ======= -->
+    <!-- <section id="why-us" class="why-us">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-5 align-items-stretch position-relative video-box"
+            style="background-image: url('assets/img/why-us.jpg')" data-aos="fade-right">
+            <a href="https://www.youtube.com/watch?v=LXb3EKWsInQ" class="glightbox play-btn mb-4"></a>
+          </div>
+
+          <div class="col-lg-7 d-flex flex-column justify-content-center align-items-stretch" data-aos="fade-left">
+            <div class="content">
+              <h3>
+                Eum ipsam laborum deleniti
+                <strong>velit pariatur architecto aut nihil</strong>
+              </h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Duis aute irure dolor in reprehenderit
+              </p>
+            </div>
+
+            <div class="accordion-list">
+              <ul>
+                <li data-aos="fade-up" data-aos-delay="100">
+                  <a data-bs-toggle="collapse" class="collapse" data-bs-target="#accordion-list-1"><span>01</span> Non
+                    consectetur a erat nam at lectus urna
+                    duis? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                  <div id="accordion-list-1" class="collapse show" data-bs-parent=".accordion-list">
+                    <p>
+                      Feugiat pretium nibh ipsum consequat. Tempus iaculis
+                      urna id volutpat lacus laoreet non curabitur gravida.
+                      Venenatis lectus magna fringilla urna porttitor rhoncus
+                      dolor purus non.
+                    </p>
+                  </div>
+                </li>
+
+                <li data-aos="fade-up" data-aos-delay="200">
+                  <a data-bs-toggle="collapse" data-bs-target="#accordion-list-2" class="collapsed"><span>02</span>
+                    Feugiat scelerisque varius morbi enim
+                    nunc? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                  <div id="accordion-list-2" class="collapse" data-bs-parent=".accordion-list">
+                    <p>
+                      Dolor sit amet consectetur adipiscing elit pellentesque
+                      habitant morbi. Id interdum velit laoreet id donec
+                      ultrices. Fringilla phasellus faucibus scelerisque
+                      eleifend donec pretium. Est pellentesque elit
+                      ullamcorper dignissim. Mauris ultrices eros in cursus
+                      turpis massa tincidunt dui.
+                    </p>
+                  </div>
+                </li>
+
+                <li data-aos="fade-up" data-aos-delay="300">
+                  <a data-bs-toggle="collapse" data-bs-target="#accordion-list-3" class="collapsed"><span>03</span>
+                    Dolor sit amet consectetur adipiscing
+                    elit? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                  <div id="accordion-list-3" class="collapse" data-bs-parent=".accordion-list">
+                    <p>
+                      Eleifend mi in nulla posuere sollicitudin aliquam
+                      ultrices sagittis orci. Faucibus pulvinar elementum
+                      integer enim. Sem nulla pharetra diam sit amet nisl
+                      suscipit. Rutrum tellus pellentesque eu tincidunt.
+                      Lectus urna duis convallis convallis tellus. Urna
+                      molestie at elementum eu facilisis sed odio morbi quis
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <!-- End Why Us Section -->
+
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="services">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Services</h2>
+          <p>
+            At SmartChip, we specialize in cutting-edge technology solutions
+            to meet the diverse needs of modern businesses. With a focus on
+            mobile app development, artificial intelligence (AI), and web
+            development, we empower organizations to thrive in the digital
+            era.
+          </p>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon-box">
+              <i><svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="M21 11V9h-2V7a2.006 2.006 0 0 0-2-2h-2V3h-2v2h-2V3H9v2H7a2.006 2.006 0 0 0-2 2v2H3v2h2v2H3v2h2v2a2.006 2.006 0 0 0 2 2h2v2h2v-2h2v2h2v-2h2a2.006 2.006 0 0 0 2-2v-2h2v-2h-2v-2Zm-4 6H7V7h10Z" />
+                  <path fill="#f6b024"
+                    d="M11.361 8h-1.345l-2.01 8h1.027l.464-1.875h2.316L12.265 16h1.062Zm-1.729 5.324L10.65 8.95h.046l.983 4.374ZM14.244 8h1v8h-1z" />
+                </svg></i>
+              <h4><a href="#">Artificial Intelligence</a></h4>
+              <p>
+                Leveraging the latest advancements in AI, we empower businesses with intelligent solutions that automate
+                tasks,
+                analyze data, and provide valuable insights. From natural language processing to machine learning
+                algorithms, we build
+                AI systems that optimize operations and drive growth.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon-box">
+              <i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="M7 5h10v2h2V3c0-1.1-.9-1.99-2-1.99L7 1c-1.1 0-2 .9-2 2v4h2zm8.41 11.59L20 12l-4.59-4.59L14 8.83L17.17 12L14 15.17zM10 15.17L6.83 12L10 8.83L8.59 7.41L4 12l4.59 4.59zM17 19H7v-2H5v4c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-4h-2z" />
+                </svg>
+              </i>
+              <h4><a href="#">Mobile App Development</a></h4>
+              <p>
+                We specialize in crafting intuitive and feature-rich mobile applications for iOS and Android platforms.
+                Whether you're
+                a startup or an enterprise, we work closely with you to understand your requirements and develop custom
+                mobile
+                solutions that align with your business goals.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon-box">
+              <i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
+                  <path fill="#f6b024"
+                    d="m4.8 11l1.9-1.9q.275-.275.275-.7T6.7 7.7q-.275-.275-.7-.275t-.7.275l-2.6 2.6q-.3.3-.3.7t.3.7l2.6 2.6q.275.275.7.275t.7-.275q.275-.275.275-.7t-.275-.7zm14.4 0l-1.9 1.9q-.275.275-.275.7t.275.7q.275.275.7.275t.7-.275l2.6-2.6q.3-.3.3-.7t-.3-.7l-2.6-2.6q-.275-.275-.7-.275t-.7.275q-.275.275-.275.7t.275.7zM2 6V5q0-.825.588-1.412T4 3h16q.825 0 1.413.588T22 5v1q0 .425-.288.713T21 7q-.425 0-.712-.288T20 6V5H4v1q0 .425-.288.713T3 7q-.425 0-.712-.288T2 6m7 15q-.425 0-.712-.288T8 20v-1H4q-.825 0-1.412-.587T2 17v-.975q0-.425.288-.7T3 15.05q.425 0 .713.287T4 16.05V17h16v-.975q0-.425.288-.7T21 15.05q.425 0 .713.287t.287.713V17q0 .825-.587 1.413T20 19h-4v1q0 .425-.288.713T15 21zm3-10" />
+                </svg>
+              </i>
+              <h4><a href="#">Web Development</a></h4>
+              <p>
+                Our team of skilled developers creates responsive and scalable web applications tailored to your
+                specific needs.
+                Whether it's a corporate website, e-commerce platform, or a complex web portal, we ensure a seamless
+                user experience
+                across devices and browsers.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-box">
+              <i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 32 32">
+                  <path fill="#f6b024"
+                    d="M25.822 10.124a10 10 0 0 0-19.644 0A7.496 7.496 0 0 0 7.5 25H8v-2h-.5a5.496 5.496 0 0 1-.377-10.98l.836-.057l.09-.833a7.998 7.998 0 0 1 15.902 0l.09.833l.836.058A5.496 5.496 0 0 1 24.5 23H24v2h.5a7.496 7.496 0 0 0 1.322-14.876" />
+                  <path fill="#f6b024"
+                    d="M23 22v-2h-2.101a4.968 4.968 0 0 0-.732-1.753l1.49-1.49l-1.414-1.414l-1.49 1.49A4.968 4.968 0 0 0 17 16.101V14h-2v2.101a4.968 4.968 0 0 0-1.753.732l-1.49-1.49l-1.414 1.414l1.49 1.49A4.968 4.968 0 0 0 11.101 20H9v2h2.101a4.968 4.968 0 0 0 .732 1.753l-1.49 1.49l1.414 1.414l1.49-1.49a4.968 4.968 0 0 0 1.753.732V28h2v-2.101a4.968 4.968 0 0 0 1.753-.732l1.49 1.49l1.414-1.414l-1.49-1.49A4.968 4.968 0 0 0 20.899 22Zm-7 2a3 3 0 1 1 3-3a3.003 3.003 0 0 1-3 3" />
+                </svg>
+              </i>
+              <h4><a href="#">Cloud Solutions</a></h4>
+              <p>
+                Embrace the flexibility and scalability of cloud computing with our tailored cloud solutions. From
+                migration to
+                cloud-native application development, we help businesses leverage the power of leading cloud platforms
+                such as AWS,
+                Azure, and Google Cloud to drive efficiency and innovation.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon-box">
+              <i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 128 128">
+                  <g fill="#b3b3b3" transform="matrix(1 0 0 .8 0 27.184)">
+                    <g transform="translate(112)">
+                      <rect width="16" height="10" y="86.02" ry="2" />
+                      <rect width="16" height="10" y="41.02" ry="2" />
+                      <rect width="16" height="10" y="18.52" ry="2" />
+                      <rect width="16" height="10" y="-3.98" ry="2" />
+                      <rect width="16" height="10" y="63.52" ry="2" />
+                    </g>
+                    <g transform="matrix(0 1.25 -.8 0 100.82 106.02)">
+                      <rect width="16" height="10" y="86.02" ry="2" />
+                      <rect width="16" height="10" y="41.02" ry="2" />
+                      <rect width="16" height="10" y="18.52" ry="2" />
+                      <rect width="16" height="10" y="-3.98" ry="2" />
+                      <rect width="16" height="10" y="63.52" ry="2" />
+                    </g>
+                    <rect width="16" height="10" y="86.02" ry="2" />
+                    <rect width="16" height="10" y="41.02" ry="2" />
+                    <rect width="16" height="10" y="18.52" ry="2" />
+                    <rect width="16" height="10" y="-3.98" ry="2" />
+                    <rect width="16" height="10" y="63.52" ry="2" />
+                    <g transform="matrix(0 1.25 -.8 0 100.82 -33.979)">
+                      <rect width="16" height="10" y="86.02" ry="2" />
+                      <rect width="16" height="10" y="41.02" ry="2" />
+                      <rect width="16" height="10" y="18.52" ry="2" />
+                      <rect width="16" height="10" y="-3.98" ry="2" />
+                      <rect width="16" height="10" y="63.52" ry="2" />
+                    </g>
+                    <rect width="100" height="126" x="14" y="-17.48" fill="#f6b024" ry="3.75" />
+                    <path fill="#fff"
+                      d="M85.3 61.15c-4.2 9.25-12.2 15.5-21.3 15.5c-13.5 0-24.5-13.75-24.5-30.62s11-30.62 24.5-30.62c9.1 0 17.1 6.25 21.3 15.63l13-9.37c-6.8-14.87-19.6-25-34.3-25c-21.8 0-39.5 22.13-39.5 49.38S42.2 95.43 64 95.43c14.6 0 27.4-10 34.2-24.75z" />
+                    <path fill="#fff"
+                      d="M44.002 37.05h5.446v3.938h-2.751v3.414h2.391v3.85h-2.391v3.377h2.775v3.964H44.01zm9.892 5.764v1.575q1.104-2.013 2.24-2.013q1.367 0 1.767 2.213q.624-1.15 1.152-1.675q.544-.525 1.263-.525q1.8 0 1.8 3.938v9.278h-2.583v-7.54q0-1.85-.768-1.85q-.784 0-.784 1.825v7.565h-2.583V47.84q0-.712-.216-1.163q-.208-.462-.536-.462q-.344 0-.56.45q-.208.45-.208 1.213v7.74h-2.575v-12.78zm10.149-6.79h2.575v8.328h.048q.472-1.013.88-1.488q.416-.475 1.064-.475q1.087 0 1.815 1.775q.728 1.763.728 5.064q0 3.051-.704 4.914q-.696 1.863-1.8 1.863q-1.15 0-1.983-2.088h-.048v1.65h-2.575zm4.55 13.117q0-3.176-1.039-3.176q-.936 0-.936 3.063q0 1.763.24 2.589q.248.8.784.8q.952 0 .952-3.276zm7.918 2.551h2.175q-.623 4.3-3.11 4.3q-1.552 0-2.464-1.85q-.903-1.85-.903-5.101q0-3.026.903-4.852q.904-1.838 2.407-1.838q.904 0 1.744.888q.832.875 1.215 2.338q.384 1.463.424 4.602h-4.31q.056 2.85 1.015 2.85q.328 0 .584-.375t.312-.975zm-1.871-3.69h1.871q-.024-1.35-.24-1.987q-.216-.65-.672-.65q-.511 0-.735.625t-.224 2.013zm9.853-11.978h2.567v19.569h-2.583v-1.676h-.032Q83.58 56.03 82.5 56.03q-1.135 0-1.84-1.863q-.695-1.863-.695-4.976q0-3.101.712-4.94q.712-1.85 1.871-1.85q1.056 0 1.944 1.9zm0 13.08q0-3.152-.976-3.152q-1.008 0-1.008 3.351q0 1.488.264 2.301q.272.8.752.8q.448 0 .704-.863q.256-.862.256-2.438zm8.597-13.08h2.567v19.569h-2.583v-1.676h-.032q-.864 2.113-1.944 2.113q-1.135 0-1.839-1.863q-.696-1.863-.696-4.976q0-3.101.712-4.94t1.871-1.85q1.056 0 1.944 1.9zm0 13.08q0-3.152-.976-3.152q-1.008 0-1.008 3.351q0 1.488.264 2.301q.272.8.752.8q.448 0 .704-.863t.256-2.438zm8.365 2.588h2.175q-.623 4.3-3.11 4.3q-1.552 0-2.464-1.85q-.904-1.85-.904-5.101q0-3.026.904-4.852q.904-1.838 2.407-1.838q.904 0 1.744.888q.832.875 1.215 2.338q.384 1.463.424 4.602h-4.31q.056 2.85 1.015 2.85q.328 0 .584-.375t.312-.975zm-1.871-3.69h1.871q-.024-1.35-.24-1.987q-.216-.65-.672-.65q-.512 0-.735.625t-.224 2.013zm9.852-11.978h2.568v19.569h-2.584v-1.676h-.032q-.863 2.113-1.943 2.113q-1.136 0-1.84-1.863q-.695-1.863-.695-4.976q0-3.101.712-4.94t1.871-1.85q1.056 0 1.943 1.9zm0 13.08q0-3.152-.975-3.152q-1.008 0-1.008 3.351q0 1.488.264 2.301q.272.8.752.8q.448 0 .704-.863q.255-.862.255-2.438z" />
+                    <ellipse cx="23" cy="-5.23" fill="#fff" rx="3" ry="3.75" />
+                  </g>
+                </svg>
+              </i>
+              <h4><a href="#">Embedded Solutions</a></h4>
+              <p>
+                Embedded So Harnessing embedded systems technology, we design and develop customized solutions for
+                various
+                applications, including IoT devices, industrial automation, and consumer electronics. Our expertise
+                ensures efficient
+                hardware-software integration, delivering reliable and innovative embedded solutions.
+              </p>
+
+            </div>
+          </div>
+    </section>
+    <!-- End Services Section -->
+
+    <!-- ======= Cta Section ======= -->
+    <section id="cta" class="cta">
+      <div class="container">
+        <div class="row" data-aos="zoom-in">
+          <div class="col-lg-9 text-center text-lg-start">
+            <h3>Call To Action</h3>
+            <p>
+              Ready to transform your ideas into reality? Let's collaborate! Contact us today to discuss your project
+              requirements,
+              and let's embark on a journey towards success together.
+            </p>
+          </div>
+          <div class="col-lg-3 cta-btn-container text-center">
+            <a class="cta-btn align-middle" href="#contact">Call To Action</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Cta Section -->
+
+    <!-- ======= Portfoio Section ======= -->
+    <!-- <section id="portfolio" class="portfoio">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Portfoio</h2>
+          <p>
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur
+            ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam
+            quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea.
+            Quia fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-12 d-flex justify-content-center">
+            <ul id="portfolio-flters">
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-app">App</li>
+              <li data-filter=".filter-card">Card</li>
+              <li data-filter=".filter-web">Web</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row portfolio-container">
+          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
+            <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>App 1</h4>
+              <p>App</p>
+              <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="App 1"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
+            <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Web 3</h4>
+              <p>Web</p>
+              <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Web 3"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
+            <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>App 2</h4>
+              <p>App</p>
+              <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="App 2"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
+            <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Card 2</h4>
+              <p>Card</p>
+              <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Card 2"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
+            <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Web 2</h4>
+              <p>Web</p>
+              <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Web 2"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
+            <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>App 3</h4>
+              <p>App</p>
+              <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="App 3"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
+            <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Card 1</h4>
+              <p>Card</p>
+              <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Card 1"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
+            <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Card 3</h4>
+              <p>Card</p>
+              <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Card 3"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
+            <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="" />
+            <div class="portfolio-info">
+              <h4>Web 3</h4>
+              <p>Web</p>
+              <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery"
+                class="portfolio-lightbox preview-link" title="Web 3"><i class="bx bx-plus"></i></a>
+              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <!-- End Portfoio Section -->
+
+    <!-- ======= Team Section ======= -->
+    <section id="team" class="team section-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Team</h2>
+          <p>
+            With our team of top-notch developers proficient in a wide range of technologies, we're equipped to handle
+            all your
+            digital needs. Whether it's mobile app development, AI integration, web development, cloud solutions, or
+            embedded
+            systems, our experts are ready to bring your projects to life. Let's collaborate to turn your ideas into
+            reality.
+          </p>
+        </div>
+
+        <!-- <div class="row">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="member d-flex align-items-start">
+              <div class="pic">
+                <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="member-info">
+                <h4>Walter White</h4>
+                <span>Chief Executive Officer</span>
+                <p>
+                  Explicabo voluptatem mollitia et repellat qui dolorum quasi
+                </p>
+                <div class="social">
+                  <a href=""><i class="ri-twitter-fill"></i></a>
+                  <a href=""><i class="ri-facebook-fill"></i></a>
+                  <a href=""><i class="ri-instagram-fill"></i></a>
+                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 mt-4 mt-lg-0" data-aos="fade-up" data-aos-delay="200">
+            <div class="member d-flex align-items-start">
+              <div class="pic">
+                <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="member-info">
+                <h4>Sarah Jhonson</h4>
+                <span>Product Manager</span>
+                <p>
+                  Aut maiores voluptates amet et quis praesentium qui senda
+                  para
+                </p>
+                <div class="social">
+                  <a href=""><i class="ri-twitter-fill"></i></a>
+                  <a href=""><i class="ri-facebook-fill"></i></a>
+                  <a href=""><i class="ri-instagram-fill"></i></a>
+                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 mt-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="member d-flex align-items-start">
+              <div class="pic">
+                <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="member-info">
+                <h4>William Anderson</h4>
+                <span>CTO</span>
+                <p>
+                  Quisquam facilis cum velit laborum corrupti fuga rerum quia
+                </p>
+                <div class="social">
+                  <a href=""><i class="ri-twitter-fill"></i></a>
+                  <a href=""><i class="ri-facebook-fill"></i></a>
+                  <a href=""><i class="ri-instagram-fill"></i></a>
+                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 mt-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="member d-flex align-items-start">
+              <div class="pic">
+                <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="member-info">
+                <h4>Amanda Jepson</h4>
+                <span>Accountant</span>
+                <p>
+                  Dolorum tempora officiis odit laborum officiis et et
+                  accusamus
+                </p>
+                <div class="social">
+                  <a href=""><i class="ri-twitter-fill"></i></a>
+                  <a href=""><i class="ri-facebook-fill"></i></a>
+                  <a href=""><i class="ri-instagram-fill"></i></a>
+                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </section>
+    <!-- End Team Section -->
+
+
+    <!-- ======= Frequently Asked Questions Section ======= -->
+    <!-- <section id="faq" class="faq section-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <ul>
+            <li data-aos="fade-up" data-aos="fade-up" data-aos-delay="100">
+              <i class="bx bx-help-circle icon-help"></i>
+              <a data-bs-toggle="collapse" class="collapse" data-bs-target="#faq-list-1">Non consectetur a erat nam at
+                lectus urna duis?
+                <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="faq-list-1" class="collapse show" data-bs-parent=".faq-list">
+                <p>
+                  Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+                  volutpat lacus laoreet non curabitur gravida. Venenatis
+                  lectus magna fringilla urna porttitor rhoncus dolor purus
+                  non.
+                </p>
+              </div>
+            </li>
+
+            <li data-aos="fade-up" data-aos-delay="200">
+              <i class="bx bx-help-circle icon-help"></i>
+              <a data-bs-toggle="collapse" data-bs-target="#faq-list-2" class="collapsed">Feugiat scelerisque varius
+                morbi enim nunc?
+                <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="faq-list-2" class="collapse" data-bs-parent=".faq-list">
+                <p>
+                  Dolor sit amet consectetur adipiscing elit pellentesque
+                  habitant morbi. Id interdum velit laoreet id donec ultrices.
+                  Fringilla phasellus faucibus scelerisque eleifend donec
+                  pretium. Est pellentesque elit ullamcorper dignissim. Mauris
+                  ultrices eros in cursus turpis massa tincidunt dui.
+                </p>
+              </div>
+            </li>
+
+            <li data-aos="fade-up" data-aos-delay="300">
+              <i class="bx bx-help-circle icon-help"></i>
+              <a data-bs-toggle="collapse" data-bs-target="#faq-list-3" class="collapsed">Dolor sit amet consectetur
+                adipiscing elit?
+                <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="faq-list-3" class="collapse" data-bs-parent=".faq-list">
+                <p>
+                  Eleifend mi in nulla posuere sollicitudin aliquam ultrices
+                  sagittis orci. Faucibus pulvinar elementum integer enim. Sem
+                  nulla pharetra diam sit amet nisl suscipit. Rutrum tellus
+                  pellentesque eu tincidunt. Lectus urna duis convallis
+                  convallis tellus. Urna molestie at elementum eu facilisis
+                  sed odio morbi quis
+                </p>
+              </div>
+            </li>
+
+            <li data-aos="fade-up" data-aos-delay="400">
+              <i class="bx bx-help-circle icon-help"></i>
+              <a data-bs-toggle="collapse" data-bs-target="#faq-list-4" class="collapsed">Tempus quam pellentesque nec
+                nam aliquam sem et tortor
+                consequat? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="faq-list-4" class="collapse" data-bs-parent=".faq-list">
+                <p>
+                  Molestie a iaculis at erat pellentesque adipiscing commodo.
+                  Dignissim suspendisse in est ante in. Nunc vel risus commodo
+                  viverra maecenas accumsan. Sit amet nisl suscipit adipiscing
+                  bibendum est. Purus gravida quis blandit turpis cursus in.
+                </p>
+              </div>
+            </li>
+
+            <li data-aos="fade-up" data-aos-delay="500">
+              <i class="bx bx-help-circle icon-help"></i>
+              <a data-bs-toggle="collapse" data-bs-target="#faq-list-5" class="collapsed">Tortor vitae purus faucibus
+                ornare. Varius vel pharetra vel
+                turpis nunc eget lorem dolor?
+                <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="faq-list-5" class="collapse" data-bs-parent=".faq-list">
+                <p>
+                  Laoreet sit amet cursus sit amet dictum sit amet justo.
+                  Mauris vitae ultricies leo integer malesuada nunc vel.
+                  Tincidunt eget nullam non nisi est sit amet. Turpis nunc
+                  eget lorem dolor sed. Ut venenatis tellus in metus vulputate
+                  eu scelerisque.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section> -->
+    <!-- End Frequently Asked Questions Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="contact">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Contact Us</h2>
+        </div>
+
+        <div class="row mt-1 d-flex justify-content-end" data-aos="fade-right" data-aos-delay="100">
+          <div class="col-lg-5">
+            <div class="info">
+              <div class="address">
+                <i class="bi bi-geo-alt"></i>
+                <h4>Location:</h4>
+                <p>Smartchip Technologies
+                  F.No:F4, Second Floor ,
+                  Daivasadan Apartments ,
+                  Malkajgiri,Hyerabad</p>
+              </div>
+
+              <div class="email">
+                <i class="bi bi-envelope"></i>
+                <h4>Email:</h4>
+                <p>info@smartchiptechno.com</p>
+              </div>
+
+              <div class="phone">
+                <i class="bi bi-phone"></i>
+                <h4>Call:</h4>
+                <p> (+91)4046008123</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-left" data-aos-delay="100">
+            <form class="php-email-form" onsubmit="trigger()">
+              <div class="row">
+                <div class="form-group mt-3">
+                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required />
+                </div>
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required />
+                </div>
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your phoneNumber" required />
+                </div>
+              </div>
+              <div class="form-group mt-3">
+                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required />
+              </div>
+              <div class="form-group mt-3">
+                <textarea class="form-control" name="message" rows="5" placeholder="Message" id="message"
+                  required></textarea>
+              </div>
+              <div class="my-3">
+                <div class="loading">Loading</div>
+                <!-- <div class="error-message"></div> -->
+                <div class="sent-message">
+                  Your message has been sent. Thank you!
+                </div>
+              </div>
+              <div class="text-center">
+                <button type="submit">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Contact Section -->
+  </main>
+  <!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <!-- <div class="footer-newsletter">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <h4>Our Newsletter</h4>
+            <p>
+              Tamen quem nulla quae legam multos aute sint culpa legam noster
+              magna
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <form action="" method="post">
+              <input type="email" name="email" /><input type="submit" value="Subscribe" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#">Home</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#about">About us</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i> <a href="#services">Services</a>
+              </li>
+              <!-- <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#">Terms of service</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#">Privacy policy</a>
+              </li> -->
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#services">Artificial Intelligence</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#services">Mobile App Development</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#services">Web Development</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#services">Cloud Solutions</a>
+              </li>
+              <li>
+                <i class="bx bx-chevron-right"></i>
+                <a href="#services">Embedded Solutions</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-contact">
+            <h4>Contact Us</h4>
+            <p>
+              Smartchip Technologies <br />
+              F.No:F4, Daivasadan Apartments ,<br />
+              Malkajgiri,Hyerabad ,<br />
+              Telangana-500047.<br />
+              <strong>Phone:</strong> (+91)4046008123<br />
+              <strong>Email:</strong> info@smartchiptechno.com<br />
+            </p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 footer-info">
+            <h3>About SmartChip Technologies</h3>
+            <p>
+              we are at the forefront of innovation, dedicated to delivering cutting-edge solutions in mobile app
+              development,
+              artificial intelligence, web development, and cloud solutions.
+            </p>
+            <div class="social-links mt-3">
+              <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+              <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+              <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+              <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+              <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>SmartChip</span></strong>. All Rights Reserved
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/anyar-free-multipurpose-one-page-bootstrap-theme/ -->
+        Designed by <a href="https://bootstrapmade.com/">SmartChip Technologies</a>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
